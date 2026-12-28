@@ -8,7 +8,8 @@
 | Event cards | [event-cards.pdf](../cards/en/event-cards.pdf) | Separate by Level I, II and III |
 | Character cards | [character-cards.pdf](../cards/en/character-cards.pdf) | Choose one portrait for each participating role |
 | Boards | [boards.pdf](../boards/en/boards.pdf) | Lay out the Island Board, the three hazard boards and the Timeline |
-| Rules | [Short](../rulebook/en/dangers-and-dwellers-short.docx) or [extended](../rulebook/en/dangers-and-dwellers-extended.docx) | Keep available at the table |
+| English rules | [Short](../rulebook/en/dangers-and-dwellers-short.docx) or [extended](../rulebook/en/dangers-and-dwellers-extended.docx) | Keep available at the table |
+| Italian rules | [Breve](../rulebook/it/dangers-and-dwellers-short.docx) or [esteso](../rulebook/it/dangers-and-dwellers-extended.docx) | Italian terminology and illustrated examples |
 
 The card PDFs contain both fronts and backs in their original page layout. Counts in the project README refer to playable fronts, not every printed panel. The Character deck contains four portraits for each of eight roles; portraits of the same role have the same rules.
 
@@ -22,6 +23,8 @@ The card PDFs contain both fronts and backs in their original page layout. Count
 Provide **12 statistic markers**, **1 turn marker**, **1 vote token per stakeholder**, and a way to track the shared treasury in Geuros. A distinct starting-player marker is also useful. Tokens and money are not supplied as separate printable files in this repository.
 
 ## Set the table
+
+The game accommodates **4–24 players aged 12–99** in 4–8 roles. With more than 8 players, assign at least one character to a team of 2–4 players. Teammates decide by majority vote and share one hand, one ability and one vote token.
 
 Start Happiness, Wealth and Population at **50**, all nine defence values at **0**, and the treasury at **200 Geuros**. Each stakeholder draws three Action cards. Prepare three Level I Events, two Level II Events and one Level III Event for the six years. The rulebook gives the complete setup and play sequence.
 

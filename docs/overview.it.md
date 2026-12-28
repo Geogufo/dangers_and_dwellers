@@ -4,7 +4,9 @@
 
 Dangers & Dwellers è un gioco da tavolo nel quale i partecipanti rappresentano gli attori di una comunità insulare. Nel corso di sei anni decidono come utilizzare un bilancio comune per prepararsi ad alluvioni, frane e terremoti.
 
-La sopravvivenza dell'isola è un obiettivo condiviso: se Felicità, Ricchezza o Popolazione raggiungono zero, tutti perdono. Se Geolie supera il sesto anno, le condizioni personali degli stakeholder determinano le medaglie e i vincitori. Chi ottiene la medaglia più alta vince; a parità di medaglia, la vittoria è condivisa.
+Si gioca in **4–24 persone dai 12 ai 99 anni**. Se siete più di 8, affidate almeno un personaggio a una squadra di 2–4 giocatori. I compagni decidono a maggioranza, condividono mano e abilità ed esprimono un solo voto al tavolo.
+
+Se anche uno solo fra gli indicatori di Felicità, Prosperità e Popolazione raggiunge zero, tutti perdono. Se Geolie supera il sesto anno, vince chi ottiene la medaglia più alta. A parità di medaglia si vince insieme.
 
 ![Plancia del rischio alluvione](../assets/images/flood-board.png)
 
@@ -12,7 +14,7 @@ La sopravvivenza dell'isola è un obiettivo condiviso: se Felicità, Ricchezza o
 
 Ogni anno si propongono e si votano carte Azione. Gli interventi hanno un costo e un tempo di realizzazione: alcuni entrano in funzione subito, altri negli anni successivi. La tesoreria è comune, mentre proposte, abilità e obiettivi appartengono ai diversi stakeholder.
 
-Le carte Evento mettono alla prova tre capacità, distinte per ciascun rischio: **Forecast**, **Mitigation** e **Response**. Il risultato modifica le condizioni dell'isola e, attraverso la Ricchezza rimasta, le entrate per gli investimenti futuri.
+Le carte Evento mettono alla prova la **Previsione**, la **Mitigazione** e l’**Intervento** per ciascun rischio. La Prosperità rimasta dopo l’Evento determina le entrate dell’anno.
 
 ## Gli otto stakeholder
 
@@ -22,7 +24,24 @@ Citizenship, Scientists, Local Government, Mass Media, Ministry of Finance, Mini
 
 I materiali di gioco sono in inglese: [carte Azione](../cards/en/action-cards.pdf), [carte Evento](../cards/en/event-cards.pdf), [carte Personaggio](../cards/en/character-cards.pdf) e [plance](../boards/en/boards.pdf).
 
-Il [rulebook breve](../rulebook/en/dangers-and-dwellers-short.docx) occupa quattro pagine; il [rulebook esteso](../rulebook/en/dangers-and-dwellers-extended.docx) ne occupa otto. Entrambi sono modificabili in Word e includono i simboli originali del gioco. La [guida ai materiali](materials.md) spiega come preparare i componenti.
+| Regolamento | Italiano | Inglese |
+| --- | --- | --- |
+| Breve, 4 pagine | [Breve](../rulebook/it/dangers-and-dwellers-short.docx) | [Short](../rulebook/en/dangers-and-dwellers-short.docx) |
+| Esteso, 8 pagine | [Esteso](../rulebook/it/dangers-and-dwellers-extended.docx) | [Extended](../rulebook/en/dangers-and-dwellers-extended.docx) |
+
+Il tabellone dei turni è in fondo a ogni regolamento. La [guida ai materiali](materials.md) spiega come preparare i componenti.
+
+Se giocate con le carte inglesi, usate queste corrispondenze.
+
+| Italiano | Inglese |
+| --- | --- |
+| Felicità (FEL) | Happiness (HAP) |
+| Prosperità (PRO) | Wealth (WEA) |
+| Popolazione (POP) | Population (POP) |
+| Previsione (PRE) | Forecast (FOR) |
+| Mitigazione (MIT) | Mitigation (MIT) |
+| Intervento (INT) | Response (RES) |
+| Impatto | Damage |
 
 ## Autori
 

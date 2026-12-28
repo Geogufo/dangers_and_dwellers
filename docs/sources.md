@@ -8,6 +8,8 @@ The four PDFs were obtained from the project's [Google Drive source folder](http
 
 ## Rulebooks
 
+The Italian editions follow the English rules and use the Italian project materials for terminology and illustrations. The sample Action is *Riqualificazione urbana*, the Event table comes from *Alluvione lampo*, and the flood board and Timeline come from the Italian boards. The character portraits are excerpts from the English Character cards.
+
 The English extended and short DOCX editions derive from the original Rulebook and the reviewed editorial version, incorporating the author's decisions. They are dated in the repository history, rather than assigned a new game version number.
 
 The current editions include original health and hazard icons, the revised Cassandra procedure, and the final medal check after year 6 income while temporary bonuses are still active. They contain a general worked Event example, without catalogues of individual special-card interactions.

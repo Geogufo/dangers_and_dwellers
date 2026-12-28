@@ -12,22 +12,27 @@ Dangers & Dwellers is a tabletop game about managing natural hazards and negotia
 
 | At the table | |
 | --- | --- |
-| Roles | 4–8 different stakeholders, played individually or in teams |
+| Ages | 12–99 |
+| Players | 4–24 players sharing 4–8 different stakeholder roles |
 | Game length | 6 years / rounds |
 | Decisions | Propose actions, negotiate, vote and invest a common budget |
 | Hazards | Floods, landslides and earthquakes |
 | Shared challenge | Keep Happiness, Wealth and Population above zero |
 | Personal goals | Earn the highest available stakeholder medal |
-| Materials | English cards, boards and two editable rulebooks |
+| Materials | English cards and boards, with short and extended rulebooks in English and Italian |
+
+With more than 8 players, assign at least one character to a team of 2–4 people. Teammates make decisions by majority vote. They share a hand, an ability and a single vote at the table.
 
 ## Start here
 
 - **[Short rulebook — 4 pages](rulebook/en/dangers-and-dwellers-short.docx)** for learning the core rules and checking them during play.
 - **[Extended rulebook — 8 pages](rulebook/en/dangers-and-dwellers-extended.docx)** for setup, abilities, timing and a worked Event example.
+- **[Regolamento breve in italiano — 4 pagine](rulebook/it/dangers-and-dwellers-short.docx)** per consultare le regole al tavolo.
+- **[Regolamento esteso in italiano — 8 pagine](rulebook/it/dangers-and-dwellers-extended.docx)** con abilità, regole di attivazione ed esempio di gioco.
 - **[Materials and printing](docs/materials.md)** for the component list and preparation guide.
 - **[Presentazione in italiano](docs/overview.it.md)** for an Italian project summary.
 
-The rulebooks are the current review editions. Both use the same rules; the shorter edition relies on the cards for individual ability details.
+The short and extended editions use the same rules. The short edition relies on the cards for individual ability details. The Timeline appears at the end of each rulebook.
 
 ## English game files
 
@@ -65,6 +70,7 @@ Read the rulebook for complete timing, costs and voting rules. If any island hea
 cards/en/          English Action, Event and Character PDFs
 boards/en/         English boards PDF
 rulebook/en/       Extended and short English DOCX rulebooks
+rulebook/it/       Extended and short Italian DOCX rulebooks
 assets/images/    Illustrations and component previews from the game
 assets/icons/     Original game symbols and statistic labels
 docs/             Project overview, materials and source records
