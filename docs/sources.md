@@ -8,7 +8,7 @@ The four PDFs were obtained from the project's [Google Drive source folder](http
 
 ## Rulebooks
 
-The Italian editions follow the English rules and use the Italian project materials for terminology and illustrations. The sample Action is *Riqualificazione urbana*, the Event table comes from *Alluvione lampo*, and the flood board and Timeline come from the Italian boards. The character portraits are excerpts from the English Character cards.
+The Italian editions follow the English rules. All four editions use the same annotated *Urban Redevelopment* diagram. The Italian guides explain the English labels and abbreviations. The Italian Event table comes from *Alluvione lampo*, the statistic labels from *Riqualificazione urbana*, and the flood board and Timeline from the Italian boards. The character portraits are excerpts from the English Character cards.
 
 The English extended and short DOCX editions derive from the original Rulebook and the reviewed editorial version, incorporating the author's decisions. They are dated in the repository history, rather than assigned a new game version number.
 
