@@ -24,7 +24,13 @@ Provide **12 statistic markers**, **1 turn marker**, **1 vote token per stakehol
 
 ## Set the table
 
-The game accommodates **4–24 players aged 12–99** in 4–8 roles. With more than 8 players, assign at least one character to a team of 2–4 players. Teammates decide by majority vote and share one hand, one ability and one vote token.
+Choose a setup for **4–32 players**.
+
+- **Standard** takes 60 minutes for 4–8 players aged 12+. Give each player a different Stakeholder.
+- **Mixed standard** takes 60 minutes for 9–15 players aged 12+. Assign some roles to individuals and others to teams.
+- **Classroom** takes 100 minutes for 16–32 upper secondary school students aged 15+. Form 8 teams of 2–4 and give each team a different Stakeholder.
+
+Players sharing a Stakeholder decide by majority vote and share one hand, one ability and one vote token.
 
 Start Happiness, Wealth and Population at **50**, all nine defence values at **0**, and the treasury at **200 Geuros**. Each stakeholder draws three Action cards. Prepare three Level I Events, two Level II Events and one Level III Event for the six years. The rulebook gives the complete setup and play sequence.
 

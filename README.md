@@ -1,6 +1,6 @@
 # Dangers & Dwellers
 
-**Six years to protect Geolie. One island. A shared treasury.**
+**One island · 4–8 Stakeholders · 6 years · One disaster each year · One shared treasury**
 
 Dangers & Dwellers is a tabletop game about managing natural hazards and negotiating public investment. Players represent the island's stakeholders, choosing how to prepare for floods, landslides and earthquakes. Everyone needs the island to survive; each stakeholder also pursues its own medal conditions.
 
@@ -10,18 +10,23 @@ Dangers & Dwellers is a tabletop game about managing natural hazards and negotia
   <img src="assets/images/flash-flood.png" width="205" alt="Flash Flood event card">
 </p>
 
-| At the table | |
+## Around the table · 4–32 players
+
+| Mode | Players | Age | Duration | Roles |
+| --- | --- | --- | --- | --- |
+| Standard | 4–8 | 12+ | 60 minutes | Each player takes a different Stakeholder role. |
+| Standard (mixed) | 9–15 | 12+ | 60 minutes | Some players take individual roles. Others share a Stakeholder. |
+| Classroom | 16–32 | 15+ | 100 minutes | Students form 8 teams of 2–4. Each team plays a different Stakeholder. |
+
+Classroom mode is designed for upper secondary school students. In both mixed and classroom play, teammates decide by majority vote and share one hand, one ability and one vote at the table.
+
+| In the game | |
 | --- | --- |
-| Ages | 12–99 |
-| Players | 4–24 players sharing 4–8 different stakeholder roles |
-| Game length | 6 years / rounds |
 | Decisions | Propose actions, negotiate, vote and invest a common budget |
 | Hazards | Floods, landslides and earthquakes |
 | Shared challenge | Keep Happiness, Wealth and Population above zero |
 | Personal goals | Earn the highest available stakeholder medal |
 | Materials | English cards and boards, with short and extended rulebooks in English and Italian |
-
-With more than 8 players, assign at least one character to a team of 2–4 people. Teammates make decisions by majority vote. They share a hand, an ability and a single vote at the table.
 
 ## Start here
 

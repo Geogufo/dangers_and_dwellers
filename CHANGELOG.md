@@ -1,5 +1,10 @@
 # Changelog
 
+## Standard and classroom modes
+
+- Updated all four rulebooks for 4–32 players. Standard play takes 60 minutes for ages 12+ with 4–8 individual players or a mixed group of 9–15. Classroom play takes 100 minutes for ages 15+ with 16–32 students in eight teams of two to four.
+- Clarified that teammates decide by majority vote and cast one vote per Stakeholder.
+
 ## Bilingual rulebooks
 
 - Added short and extended Italian rulebooks with Italian card and board illustrations.

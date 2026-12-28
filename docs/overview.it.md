@@ -1,10 +1,18 @@
 # Dangers & Dwellers
 
-**Proteggere Geolie, negoziare gli investimenti, affrontare i rischi naturali.**
+**Un’isola · 4–8 ruoli · 6 anni · Un disastro all’anno · Una cassa comune**
 
 Dangers & Dwellers è un gioco da tavolo nel quale i partecipanti rappresentano gli attori di una comunità insulare. Nel corso di sei anni decidono come utilizzare un bilancio comune per prepararsi ad alluvioni, frane e terremoti.
 
-Si gioca in **4–24 persone dai 12 ai 99 anni**. Se siete più di 8, affidate almeno un personaggio a una squadra di 2–4 giocatori. I compagni decidono a maggioranza, condividono mano e abilità ed esprimono un solo voto al tavolo.
+## Al tavolo · 4–32 giocatori
+
+| Modalità | Giocatori | Età | Durata | Ruoli |
+| --- | --- | --- | --- | --- |
+| Standard | 4–8 | 12+ | 60 minuti | Ogni giocatore interpreta un personaggio diverso. |
+| Standard mista | 9–15 | 12+ | 60 minuti | Alcuni giocano da soli, altri condividono un personaggio. |
+| In classe | 16–32 | 15+ | 100 minuti | Gli studenti formano 8 squadre di 2–4 persone. Ogni squadra interpreta un personaggio diverso. |
+
+La modalità in classe è pensata per le scuole secondarie di secondo grado. Nella variante mista e in classe, chi interpreta lo stesso personaggio decide a maggioranza e condivide una mano, un’abilità e un solo voto al tavolo.
 
 Se anche uno solo fra gli indicatori di Felicità, Prosperità e Popolazione raggiunge zero, tutti perdono. Se Geolie supera il sesto anno, vince chi ottiene la medaglia più alta. A parità di medaglia si vince insieme.
 
